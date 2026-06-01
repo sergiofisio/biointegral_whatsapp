@@ -1,0 +1,25 @@
+export const messageIntentValues = [
+  'GREETING',
+  'PRICE',
+  'SCHEDULE',
+  'RESCHEDULE',
+  'CANCEL',
+  'SERVICE_INFO',
+  'MICROPHYSIOTHERAPY',
+  'BIODECODAGE',
+  'PSYCHK',
+  'BIORRESONANCE',
+  'ANXIETY',
+  'DEPRESSION',
+  'PAIN',
+  'OVERWEIGHT',
+  'EMOTIONAL_SUPPORT',
+  'LOCATION',
+  'ONLINE_OR_PRESENTIAL',
+  'HUMAN_REQUEST',
+  'COMPLAINT',
+  'EMERGENCY',
+  'UNKNOWN',
+] as const;
+
+export type MessageIntentValue = (typeof messageIntentValues)[number];

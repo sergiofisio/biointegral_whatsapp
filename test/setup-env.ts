@@ -1,0 +1,9 @@
+process.env.DATABASE_URL ??= 'postgresql://postgres:postgres@localhost:5432/biointegral_test';
+process.env.OPENAI_API_KEY ??= 'test-openai-key';
+process.env.OPENAI_MODEL ??= 'gpt-test';
+process.env.META_VERIFY_TOKEN ??= 'test-verify-token';
+process.env.META_ACCESS_TOKEN ??= 'test-meta-token';
+process.env.META_PHONE_NUMBER_ID ??= 'test-phone-number-id';
+process.env.META_API_VERSION ??= 'v24.0';
+process.env.APP_PORT ??= '3000';
+process.env.NODE_ENV ??= 'test';
